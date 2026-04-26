@@ -1,0 +1,12 @@
+.Weather {
+  border: 1px solid #dee1e6;
+}
+.weather-icon {
+  width: 100px;
+  display: flex;
+  margin-right: 800px;
+}
+
+.celsius-degrees {
+  display: flex;
+}
