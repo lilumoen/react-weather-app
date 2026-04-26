@@ -7,7 +7,11 @@ export default function App() {
     <div className="App">
       <h1> Weather App </h1>
       <footer>
-        This project was coded by Lill Moen and is open-sourced on{" "}
+        This project was coded by{" "}
+        <a href="https://lillmoen.netlify.app/" target="_blank">
+          Lill Moen
+        </a>{" "}
+        and is open-sourced on{" "}
         <a href="https://github.com/lilumoen/react-weather-app" target="_blank">
           Github
         </a>
